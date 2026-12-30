@@ -1,1 +1,2 @@
-const s=require('fs'),e=process.env,d=e.MAKEFUN_INPUT_DIR||'/input',o=e.MAKEFUN_OUTPUT_DIR||'/output',f=s.readdirSync(d).find(x=>x.endsWith('.in'));s.mkdirSync(o,{recursive:true});s.writeFileSync(o+'/'+f.slice(0,-3)+'.out',(''+s.readFileSync(d+'/'+f)).replace(/[a-zA-Z]/g,c=>String.fromCharCode(c.charCodeAt(0)^32)))
+const s=require('fs'),e=process.env,d=e.MAKEFUN_INPUT_DIR||'/input',o=e.MAKEFUN_OUTPUT_DIR||'/output',f=s.readdirSync(d).find(x=>x.endsWith('.in'));
+s.mkdirSync(o,{recursive:true});s.writeFileSync(o+'/'+f.slice(0,-3)+'.out',(''+s.readFileSync(d+'/'+f)).replace(/[a-zA-Z]/g,c=>String.fromCharCode(c.charCodeAt(0)^32)))
